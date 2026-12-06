@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SheetSnap — Instant Web Table & List Exporter for Chrome</title>
+  <style>
+    :root { --bg:#0f172a; --card:#1e293b; --border:#334155; --text:#f8fafc; --muted:#94a3b8; --emerald:#10b981; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .container { max-width:920px; margin:0 auto; padding:48px 24px; }
+    .badge { display:inline-block; background:rgba(16,185,129,0.15); color:#34d399; font-weight:700; font-size:12px; padding:4px 12px; border-radius:999px; margin-bottom:16px; }
+    h1 { font-size:42px; line-height:1.15; margin-bottom:16px; letter-spacing:-0.02em; }
+    h1 span { color:var(--emerald); }
+    p.lead { font-size:19px; color:var(--muted); max-width:680px; margin-bottom:32px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin:36px 0; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:22px; }
+    .card h3 { font-size:17px; margin-bottom:8px; color:#fff; }
+    .card p { font-size:14px; color:var(--muted); }
+    .pricing { background:linear-gradient(145deg,#1e293b,#064e3b); border:1px solid var(--emerald); border-radius:16px; padding:32px; margin:40px 0; }
+    .price-tag { font-size:36px; font-weight:800; color:#fff; margin:8px 0; }
+    .legal { margin-top:48px; padding-top:32px; border-top:1px solid var(--border); font-size:14px; color:var(--muted); }
+    .legal h2 { color:#fff; font-size:20px; margin:20px 0 8px; }
+    a { color:#34d399; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <span class="badge">CHROME MANIFEST V3 EXTENSION</span>
+    <h1>Turn Any Web List or Table Into Clean <span>CSV, Excel &amp; Notion</span></h1>
+    <p class="lead">
+      SheetSnap extracts HTML tables, e-commerce product grids, and B2B directory cards directly inside Chrome's Side Panel — 100% locally in your browser with zero cloud uploads.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>🔍 1-Click Auto-Scan</h3>
+        <p>Automatically detects structured tables and repeating card grids on any webpage without writing XPath or CSS selectors.</p>
+      </div>
+      <div class="card">
+        <h3>🎯 Visual Card Picker</h3>
+        <p>Hover and click any card or list item on modern single-page apps to align titles, prices, ratings, and URLs into columns.</p>
+      </div>
+      <div class="card">
+        <h3>⏬ Multi-Page &amp; Auto-Scroll</h3>
+        <p>Harvest paginated tables and infinite-scroll feeds with automatic row deduplication and instant UTF-8 CSV / Excel / Markdown export.</p>
+      </div>
+    </div>
+
+    <div class="pricing" id="pricing">
+      <span class="badge">SIMPLE PRICING · NO SUBSCRIPTION FATIGUE</span>
+      <h2>SheetSnap Pro — Lifetime License</h2>
+      <div class="price-tag">$19 USD <span style="font-size:15px;font-weight:400;color:#cbd5e1;">one-time payment</span></div>
+      <p style="color:#e2e8f0;margin-top:8px;">
+        • <strong>Free Tier:</strong> Unlimited scans &amp; column customization, up to 20 rows per export.<br />
+        • <strong>Pro Lifetime ($19):</strong> Unlimited rows, Auto-Scroll Feed Harvester, Styled Excel (.xls) export, and Deep Link/Image URL extraction on up to 3 devices.
+      </p>
+    </div>
+
+    <div class="legal" id="privacy">
+      <h2>Privacy Policy</h2>
+      <p>Last updated: December 2026</p>
+      <p style="margin-top:8px;">
+        <strong>1. 100% Local Data Processing:</strong> SheetSnap parses webpage DOM elements (tables and repeating lists) strictly locally inside your browser only when you click Auto-Scan or Visual Picker. Extracted webpage data never leaves your device and is never uploaded to external servers.<br />
+        <strong>2. License Verification:</strong> When activating an optional SheetSnap Pro license key, only your license key and a generic device label are sent to our Merchant of Record, Polar.sh (<code>api.polar.sh</code>), to verify entitlement.<br />
+        <strong>3. Zero Tracking:</strong> SheetSnap does not collect browsing history, inject advertisements, or sell user data.
+      </p>
+
+      <h2 id="terms">Terms of Service, Refund Policy &amp; Customer Support</h2>
+      <p>
+        SheetSnap Pro is sold as a digital software license fulfilled via Polar.sh. Because SheetSnap offers a free tier to test compatibility on your target websites prior to purchase, we encourage testing the free version first. If you encounter a technical defect that we cannot resolve within 14 days of purchase, please reach out for support or refund review.<br />
+        <strong>Customer Support:</strong> <a href="https://github.com/bryan950806-beep/sheetsnap/issues" target="_blank" rel="noopener">github.com/bryan950806-beep/sheetsnap/issues</a>
+      </p>
+    </div>
+  </div>
+</body>
+</html>
