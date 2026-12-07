@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SitePulse — WCAG 2.2 Accessibility &amp; SEO Audit Extension</title>
+  <style>
+    :root { --bg:#090d16; --card:#131c2e; --border:#26334d; --text:#f8fafc; --muted:#94a3b8; --indigo:#6366f1; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .container { max-width:920px; margin:0 auto; padding:48px 24px; }
+    .badge { display:inline-block; background:rgba(99,102,241,0.18); color:#a5b4fc; font-weight:700; font-size:12px; padding:4px 12px; border-radius:999px; margin-bottom:16px; }
+    h1 { font-size:40px; line-height:1.15; margin-bottom:16px; }
+    h1 span { color:#818cf8; }
+    p.lead { font-size:18px; color:var(--muted); max-width:680px; margin-bottom:32px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin:32px 0; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:22px; }
+    .card h3 { font-size:17px; margin-bottom:8px; color:#fff; }
+    .card p { font-size:14px; color:var(--muted); }
+    .pricing { background:linear-gradient(145deg,#131c2e,#1e1b4b); border:1px solid var(--indigo); border-radius:16px; padding:32px; margin:36px 0; }
+    .price-tag { font-size:36px; font-weight:800; color:#fff; margin:8px 0; }
+    .legal { margin-top:44px; padding-top:28px; border-top:1px solid var(--border); font-size:14px; color:var(--muted); }
+    .legal h2 { color:#fff; font-size:20px; margin:18px 0 8px; }
+    a { color:#a5b4fc; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <span class="badge">FOR WEB AGENCIES, FREELANCERS &amp; SEO CONSULTANTS</span>
+    <h1>Instant WCAG 2.2 AA &amp; SEO Audits With <span>White-Label Client PDFs</span></h1>
+    <p class="lead">
+      SitePulse scans any webpage locally in Chrome's Side Panel for ADA/EAA accessibility violations, contrast ratios, and technical SEO gaps — and exports branded client PDF reports in 1 click.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>🛡️ WCAG 2.2 AA &amp; Contrast Math</h3>
+        <p>Audits sRGB relative luminance contrast ratios, missing alt/ARIA labels, 24×24px target sizes, zoom locks, and heading hierarchy.</p>
+      </div>
+      <div class="card">
+        <h3>🔎 Technical SEO &amp; Schema</h3>
+        <p>Checks SERP title/description lengths, canonical links, OpenGraph social cards, and JSON-LD structured data.</p>
+      </div>
+      <div class="card">
+        <h3>📄 White-Label Agency PDFs</h3>
+        <p>Customize reports with your Studio Name &amp; Contact CTA to turn cold outreach audits into high-ticket client retainers.</p>
+      </div>
+    </div>
+
+    <div class="pricing">
+      <span class="badge">AGENCY LIFETIME DEAL</span>
+      <h2>SitePulse Pro — Agency License</h2>
+      <div class="price-tag">$29 USD <span style="font-size:15px;font-weight:400;color:#cbd5e1;">one-time payment</span></div>
+      <p style="color:#e2e8f0;margin-top:8px;margin-bottom:20px;">
+        • <strong>Free Tier:</strong> Instant WCAG 2.2 &amp; SEO Health Scores + top 8 issue fixes &amp; live DOM highlighter.<br />
+        • <strong>Agency Pro ($29):</strong> Branded White-Label Client PDF Reports, unlimited issue remediation snippets, and 1-click CSV export on up to 3 devices.
+      </p>
+      <a href="https://buy.polar.sh/polar_cl_mMxA1bx9ylA2oJOGh44Lcc4XCWvldGkkOUMnX4fPmx7" style="display:inline-block;background:#6366f1;color:#fff;font-weight:700;padding:12px 24px;border-radius:8px;text-decoration:none;">Get SitePulse Agency License →</a>
+    </div>
+
+    <div class="legal" id="privacy">
+      <h2>Privacy Policy</h2>
+      <p>Last updated: December 2026</p>
+      <p style="margin-top:8px;">
+        <strong>1. 100% Local Webpage Auditing:</strong> SitePulse evaluates DOM accessibility and SEO elements strictly locally inside your browser when you run an audit. Audited website HTML, text, and client staging URLs are never uploaded to external servers.<br />
+        <strong>2. License Verification:</strong> When activating an optional SitePulse Pro license key, only your license key and a generic device label are sent to our Merchant of Record, Polar.sh (<code>api.polar.sh</code>), to verify entitlement. Agency branding fields are stored locally in <code>chrome.storage.local</code>.<br />
+        <strong>3. Zero Tracking:</strong> SitePulse does not collect browsing history, inject advertisements, or sell user data.
+      </p>
+
+      <h2 id="support">Terms &amp; Customer Support</h2>
+      <p>
+        SitePulse Pro is sold as a digital license via Polar.sh. Test the free tier prior to purchase; if you experience a technical defect within 14 days, contact us via <a href="https://github.com/bryan950806-beep/sheetsnap/issues" target="_blank" rel="noopener">GitHub Support Issues</a>.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
